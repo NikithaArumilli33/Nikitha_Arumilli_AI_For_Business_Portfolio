@@ -17,7 +17,7 @@ Across these modules I worked through the full machine learning workflow, from r
 Together, these projects gave me hands-on practice with the end-to-end process that real machine learning work requires: understanding the data, preparing it, training and tuning a model, evaluating the results, and communicating them clearly. The final NLP project, an SMS spam classifier that reached about 98% test accuracy, is a good example of applying these skills to a practical business problem.<br>
 
 **AI Statement**<br>
-AI_STATEMENT_PLACEHOLDER<br>
+I used generative AI tools, specifically Gemini, to support my work across all of these projects. I used Gemini inside Google Colab to fix errors that came up while running my notebooks and to help me understand what each step of the code was doing. I used Gemini to help write and organize code, to explain machine learning and NLP concepts. After using these tools and my own understanding, I ran the code myself, checked the outputs, and reviewed all explanations to make sure I understood them and could stand behind my results. I have not used Gemini in Colab before these assignments and having AI in built for all of these tools also helped me understand how AI is changin the work they do at companies and how fast they are delivering the coding and documentation for their products.<br>
 
 ## Projects completed in this course
 
